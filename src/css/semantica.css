@@ -1,0 +1,79 @@
+/* Variáveis Globais */
+
+:root{
+    --color1: goldenrod; 
+    --color2: purple;
+    --color3: yellow;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: transparent;
+}
+
+#container{
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    padding:10px;
+
+}
+
+header{
+    background:var(--color1);
+    text-align: center;
+    padding: 20px;
+}
+
+#conteudo-principal{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+}
+
+#conteudo{
+    background: var(--color2);
+    color: var(--color3);
+    text-align: center;
+    padding:100px;
+}
+
+aside{
+    flex:1;
+    background:var(--color3);
+    padding:20px;
+}
+
+footer{
+    background: var(--color1);
+    padding:20px;
+}
+
+//responsividade
+@media (max-width: 700px){
+    #container{
+        flex-direction:column;
+    }
+    #conteudo-principal{
+        display: flex;
+        flex-grow: 1;
+    }
+    #conteudo{
+        flex: 2;
+    }
+    aside{
+        flex:1; 
+    }
+
+}
+//display:flex; - display: tela, flex: flexionar
+//flex-direction:column; - direção do flex, deixar o texto em colunas.
+//flex-direction:row; - garante que o texto fique um do lado do outro.
+//gap:10px; - espaçamento entre os elementos
+//width:100%; - usar o conteúdo todo da página
