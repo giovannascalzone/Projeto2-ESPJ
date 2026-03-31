@@ -1,6 +1,37 @@
 *{
-    margin: 0;
-    padding: 0;
-    background:pink;
+    margin: 0; //Remove o espaço externo
+    padding: 0; //Remove o espaço interno
+    box-sizing: boder-box; // largura/altura do elemento evitando que estoure
+}
 
+/* 
+margin: 10px; - todos os lados
+margin: 10px 20px; - 10px(topo e inferior) e 20px(esquerda e direita)
+margin: 10px 15px 20px 10px; - ordem(topo, direito, inferior, esquerdo)
+ */
+
+ body{
+    background: transparent;
+    /* background-image:linear-gradient(, pink, aqua, pink); */
+ }
+
+ #texto1{
+    color: blue;
+    font-size: 60px;
+    font-family: arial;
+}
+ #texto2{
+    color: red;
+    font-size: 50px;
+    font-family: arial;
+}
+ #texto3{
+    color: green;
+    font-size: 40px;
+    font-family: arial;
+}
+ .texto{
+    color: pink;
+    font-size: 80px;
+    font-family: arial;
 }
